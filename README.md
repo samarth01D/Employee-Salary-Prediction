@@ -77,25 +77,31 @@ These metrics are from the model evaluation run during project development.
 
 ## Project Screenshots
 
-Add your actual dashboard screenshots below. The filenames must match the images uploaded to your repository.
-
-### 1. Dashboard Overview
+### Dashboard Overview
 ![Dashboard Overview](Screenshot%202026-12-10%20004536.png)
 
-### 2. Dashboard Visualizations
-![Dashboard Visualizations](Screenshot%202026-12-10%20121551.png)
+### Dashboard Screenshot 1
+![Dashboard Screenshot 1](Screenshot%202026-12-10%20121551.png)
 
-### 3. Salary Prediction Form
-![Salary Prediction Form](Screenshot%202026-12-10%20121741.png)
+### Dashboard Screenshot 2
+![Dashboard Screenshot 2](Screenshot%202026-12-10%20121741.png)
 
-### 4. Salary Prediction Result
-![Salary Prediction Result](Screenshot%202026-12-10%20121804.png)
+### Dashboard Screenshot 3
+![Dashboard Screenshot 3](Screenshot%202026-12-10%20121804.png)
 
-### 5. Dashboard Summary
-![Dashboard Summary](Screenshot%202026-12-10%20121843.png)
+### Dashboard Screenshot 4
+![Dashboard Screenshot 4](Screenshot%202026-12-10%20121843.png)
 
-### 6. Additional Dashboard View
-![Additional Dashboard View](Screenshot%202026-12-10%20121906.png)
+### Dashboard Screenshot 5
+![Dashboard Screenshot 5](Screenshot%202026-12-10%20121906.png)
+
+### Dashboard Screenshot 6
+![Dashboard Screenshot 6](Screenshot%202026-12-10%20121937.png)
+
+### Dashboard Screenshot 7
+![Dashboard Screenshot 7](Screenshot%202026-12-10%20122114.png)
+
+
 
 ## How to Run the Project
 
